@@ -1,0 +1,1 @@
+{"dependencies":{},"description":"Facebook Messenger chatbot for Athar Academy (أثر أكاديمي) — answers private teachers in Iraqi Arabic and collects workbook-design orders.","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"athar-academy-chatbot","private":true,"scripts":{"start":"node server.js","test":"node test-webhook.js"},"version":"1.0.0"}

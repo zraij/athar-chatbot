@@ -1,0 +1,15 @@
+# Render Blueprint — one-click deploy of the Athar Academy chatbot.
+# The free plan sleeps after 15 minutes idle; see README.md for the
+# keep-alive option and the $7/mo always-on upgrade.
+services:
+  - type: web
+    name: athar-academy-chatbot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: VERIFY_TOKEN
+        sync: false
+      - key: PAGE_ACCESS_TOKEN
+        sync: false
